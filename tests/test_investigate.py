@@ -4,10 +4,17 @@ from unittest.mock import Mock, patch
 from pathlib import Path
 from radar.core import Agent
 from radar.official import ANOMALY
-from radar.investigate import allowed, fetch_text, investigate, investigation_query
+from radar.investigate import Text, allowed, fetch_text, investigate, investigation_query
 from test_radar import paper
 
 class InvestigationTests(unittest.TestCase):
+    def test_empty_href_preserves_text_and_following_links(self):
+        page = ('<a href>First</a><a>Second</a><a href="">Third</a>'
+                '<a href="https://github.com/lab/repo">Code</a>')
+        self.assertEqual(Text(page).parts, [
+            'First', 'Second', 'Third', 'https://github.com/lab/repo', 'Code',
+        ])
+
     def test_blocks_pdf_download_and_private_targets(self):
         for url in ['https://arxiv.org/pdf/1234.12345', 'https://arxiv.org/a.pdf',
                     'https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=1',
@@ -83,7 +90,7 @@ class InvestigationTests(unittest.TestCase):
             with self.assertRaises(urllib.error.HTTPError): investigate(item,'test')
 
     def test_excerpt_keeps_body_instead_of_repeating_navigation(self):
-        from radar.investigate import excerpt, Text
+        from radar.investigate import excerpt
         text='Industrial dataset navigation. '*250+'MVTec experimental evidence. '+'x'*16000
         result=excerpt(text)
         self.assertIn('MVTec experimental evidence.',result)

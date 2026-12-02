@@ -37,7 +37,7 @@ class Text(HTMLParser):
     def handle_starttag(self, tag, attrs):
         if tag in ('script', 'style', 'nav'): self.hidden += 1
         if tag == 'a' and not self.hidden:
-            href = dict(attrs).get('href', '')
+            href = dict(attrs).get('href') or ''
             if href.startswith('https://github.com/'):
                 self.parts.append(href)
     def handle_endtag(self, tag):
