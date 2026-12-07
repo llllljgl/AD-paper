@@ -8,9 +8,9 @@
 
 **快速导航**
 
-[AAAI 2026](#aaai-2026) · [ACMMM 2026](#acmmm-2026) · [CVPR 2026](#cvpr-2026) · [ECCV 2026](#eccv-2026) · [ICLR 2026](#iclr-2026) · [ICML 2026](#icml-2026) · [IJCAI 2026](#ijcai-2026) · [IJCV 2026](#ijcv-2026) · [NeurIPS 2026](#neurips-2026) · [TIP 2026](#tip-2026) · [TPAMI 2026](#tpami-2026) · [WACV 2027](#wacv-2027) · [arXiv 2026](#arxiv-2026)
+[AAAI 2026](#aaai-2026) · [ACMMM 2026](#acmmm-2026) · [CVPR 2026](#cvpr-2026) · [ECCV 2026](#eccv-2026) · [ICLR 2026](#iclr-2026) · [ICML 2026](#icml-2026) · [IJCAI 2026](#ijcai-2026) · [IJCV 2026](#ijcv-2026) · [Information Fusion 137 (2027) 104644 2027](#information-fusion-137-2027-104644-2027) · [NeurIPS 2026](#neurips-2026) · [TIP 2026](#tip-2026) · [TPAMI 2026](#tpami-2026) · [WACV 2027](#wacv-2027) · [arXiv 2026](#arxiv-2026)
 
-已收录 **153 篇** · 待筛选 **12 篇**
+已收录 **176 篇** · 待筛选 **14 篇**
 
 ### AAAI 2026
 
@@ -42,6 +42,7 @@
 
 | 论文 (Paper) | 核心亮点 / 方法简述 | 链接 |
 | :--- | :--- | :---: |
+| **[AggCLIP: Aggregating CLIP for Zero-Shot Multimodal Anomaly Detection](https://arxiv.org/abs/2611.24643)** | `零样本异常检测` `多模态` AggCLIP用CLIP融合点云与RGB进行零样本多模态缺陷定位，在MVTec 3D-AD和Eyecandies上验证，适合关注三维工业异常检测的读者。 | [PDF](https://arxiv.org/pdf/2611.24643) |
 | **[Perturb, Aggregate then Reconstruct: Consensus Aggregation and Fourier-Attended Multi-Decoders for Reconstruction-based Multi-View Anomaly Detection](https://arxiv.org/abs/2611.12477)** | `多视角异常检测` `重建` 提出特征扰动与共识聚合的多解码器重建框架，在Real-IAD多视角工业异常检测上完成像素级定位评估，值得关注。 | [PDF](https://arxiv.org/pdf/2611.12477) · [Code](https://github.com/SpatialAILab/PAR_mvad) |
 
 [↑ 返回导航](#论文清单)
@@ -160,9 +161,18 @@
 
 | 论文 (Paper) | 核心亮点 / 方法简述 | 链接 |
 | :--- | :--- | :---: |
+| **[FedDyMem: Efficient Federated Learning with Dynamic Memory and Memory-Reduce for Unsupervised Image Anomaly Detection](https://doi.org/10.1007/s11263-026-03125-2)** | `联邦学习` `记忆库` 联邦无监督图像异常检测方法，用动态记忆库共享替代参数传输并做记忆压缩；在含工业产品的六类数据集上验证，适合关注隐私保护下工业缺陷检测的读者。 | — |
 | **[ResAD++: Towards Class Agnostic Anomaly Detection via Residual Feature Learning](https://doi.org/10.1007/s11263-026-02885-1)** | `跨类别` `残差特征` 匹配正常参考并用特征差构造残差，再学习跨类别的正常残差分布，支持对未见类别直接检测。 | [PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-02885-1.pdf) · [Code](https://github.com/xcyao00/ResAD) |
 | **[Learning Feature Inversion for Multi-class Anomaly Detection under General-purpose COCO-AD Benchmark](https://doi.org/10.1007/s11263-026-02809-z)** | `特征反演` `多类异常检测` 提出InvAD特征反演重建框架，用空间风格调制提升多类无监督工业缺陷检测，配合COCO-AD新基准与阈值敏感指标，可在MVTec AD、VisA上验证。 | — |
 | **[The MVTec AD 2 Dataset: Advanced Scenarios for Unsupervised Anomaly Detection](https://doi.org/10.1007/s11263-026-02743-0)** | `工业基准` `微小缺陷` 扩展 MVTec 基准，覆盖透明件、重叠件、微小缺陷和特殊光照，并提供光照变化场景用于测试鲁棒性。 | [PDF](https://link.springer.com/content/pdf/10.1007/s11263-026-02743-0.pdf) |
+
+[↑ 返回导航](#论文清单)
+
+### Information Fusion 137 (2027) 104644 2027
+
+| 论文 (Paper) | 核心亮点 / 方法简述 | 链接 |
+| :--- | :--- | :---: |
+| **[Fuse Before Reconstruct: A Novel Reconstruction Paradigm for Multimodal Industrial Anomaly Detection](https://arxiv.org/abs/2611.24541)** | `多模态` `三维异常检测` 该文提出先融合再重建范式，联合图像与点云特征做工业异常检测，在MVTec 3D-AD和Eyecandies上验证有效。 | [PDF](https://arxiv.org/pdf/2611.24541) |
 
 [↑ 返回导航](#论文清单)
 
@@ -171,8 +181,8 @@
 | 论文 (Paper) | 核心亮点 / 方法简述 | 链接 |
 | :--- | :--- | :---: |
 | **[GATE-AD: Graph Attention Network Encoding for Few-Shot Industrial Visual Anomaly Detection](https://neurips.cc/virtual/2026/poster/151322)** | `少样本` `图注意力` 把局部图像特征建成近邻图，用图注意力重建正常的邻域关系，以重建误差检测缺陷。 | — |
-| **[UniDG: Universal Defect Generation via Defect-Context Editing](https://neurips.cc/virtual/2026/poster/154905)** | `异常合成` `编辑模型` 整理正常图、异常图、掩码和描述的配对数据，以编辑方式生成多种场景的缺陷并支持下游检测训练。 | — |
-| **[AirIAD: Agentic Iterative Reasoning for Industrial Anomaly Detection](https://neurips.cc/virtual/2026/poster/153593)** | `智能体` `多模态` 让模型迭代调用局部放大和知识检索工具，交叉核对视觉与语义证据，逐步细化缺陷诊断。 | — |
+| **[UniDG: Unified Defect Generation via Defect-Context Editing](https://neurips.cc/virtual/2026/poster/154905)** | `异常合成` `编辑模型` 整理正常图、异常图、掩码和描述的配对数据，以编辑方式生成多种场景的缺陷并支持下游检测训练。 | — |
+| **[AirIAD: Agentic Iterative Reasoning for Industrial Anomaly Detection](https://neurips.cc/virtual/2026/poster/153593)** | `智能体` `多模态` 让模型迭代调用局部放大和知识检索工具，交叉核对视觉与语义证据，逐步细化缺陷诊断。 | [Code](https://github.com/FisherYuuri/AirIAD) |
 | **[M3-AD: Reflection-aware Multi-modal, Multi-category, and Multi-dimensional Benchmark and Framework for Industrial Anomaly Detection](https://neurips.cc/virtual/2026/poster/149620)** | `工业基准` `多模态` 提供用于训练和评估工业质检模型反思能力的数据，并让模型在初次判断不可靠时重新检查和修正结果。 | — |
 | **[An Efficient Cross-modal Feature Reconstruction Model for Multimodal Multi-class Anomaly Detection](https://neurips.cc/virtual/2026/poster/153426)** | `多模态` `多类别` 重建 RGB 与三维之间的互补特征，减少多类别模型把异常特征也准确重建而导致漏检的情况。 | — |
 | **[Towards Generalizable 3D Anomaly Detection via Relational Inconsistency Modeling](https://neurips.cc/virtual/2026/poster/152419)** | `三维质检` `几何一致性` 用人为构造的几何关系破坏训练模型，让它通过邻域结构不一致识别不同类别零件的三维缺陷。 | — |
@@ -238,6 +248,26 @@
 
 | 论文 (Paper) | 核心亮点 / 方法简述 | 链接 |
 | :--- | :--- | :---: |
+| **[When Visual Adaptation Erodes Text Anchors: Cross-Model Anchor Sharing for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2612.05319)** | `零样本异常检测` `CLIP` CoMAS通过跨模型共享文本锚点抑制视觉适应造成的锚点侵蚀，在15个工业与医学数据集上提升零样本检测与定位。 | [PDF](https://arxiv.org/pdf/2612.05319) |
+| **[OWA-LAD: Open-World Agentic Component Modeling for Training-Free Logical Anomaly Detection](https://arxiv.org/abs/2612.04956)** | `逻辑异常检测` `开放世界` OWA-LAD面向工业逻辑与结构异常检测，自动发现部件并构建掩码，无需训练即在MVTec LOCO AD等方面取得优异表现。 | [PDF](https://arxiv.org/pdf/2612.04956) |
+| **[PhysTan: Physical Reference Geometry for Training-Free Few-Shot Multimodal 3D Anomaly Detection](https://arxiv.org/abs/2612.04157)** | `少样本` `多模态3D` PhysTan利用物理参考几何与局部重建进行无需训练的少样本多模态3D异常检测，在MVTec 3D-AD和Eyecandies上验证了图像与几何异常定位效果。 | [PDF](https://arxiv.org/pdf/2612.04157) |
+| **[Data-Usage Protocols in Industrial Anomaly Detection: A Critical Review of Comparison Boundaries and Deployment Requirements](https://arxiv.org/abs/2612.03819)** | `工业异常检测` `评测协议` 本文提出十二字段数据使用协议，规范工业异常检测基准比较与部署报告；并在MVTec上量化少样本/零样本检测器的可复现性与误报校准需求，适合作为评测与部署参考。 | [PDF](https://arxiv.org/pdf/2612.03819) |
+| **[PRESS-AD: PCA Residuals for Encoder Supervision and Scoring in Few-Shot Industrial Anomaly Detection](https://arxiv.org/abs/2612.03160)** | `少样本` `PCA残差` 用PCA残差监督编码器并作为评分准则的少样本工业异常检测方法，在MVTec-AD和VisA上验证检测与定位，可关注其无独立检测头的设计。 | [PDF](https://arxiv.org/pdf/2612.03160) |
+| **[SelectIAD: An Expert-Inspired Agent for Task-Adaptive Model Selection in Industrial Anomaly Detection](https://arxiv.org/abs/2612.03071)** | `模型选择` `工业检测` 提出专家式LLM智能体，在VisA等工业数据集上自适应选择异常检测器，可参考其模型选择评估思路。 | [PDF](https://arxiv.org/pdf/2612.03071) |
+| **[Revisiting Few-Shot Multimodal Anomaly Detection without Heuristic Pre- and Post-Processing](https://arxiv.org/abs/2612.02050)** | `多模态异常检测` `少样本` 提出无启发式预/后处理的少样本多模态异常检测方法，在MVTec 3D-AD与Eyecandies上验证定位性能，值得关注其多模态缺陷合成与评测思路。 | [PDF](https://arxiv.org/pdf/2612.02050) |
+| **[Antithetic Flow-Matching Residuals for Multi-Class Anomaly Detection](https://arxiv.org/abs/2612.01546)** | `流匹配` `多类异常检测` 用对偶噪声流匹配残差做多类工业异常检测，在 MVTec AD、VisA、BTAD 上验证，值得关注其免类别标签与推理速度。 | [PDF](https://arxiv.org/pdf/2612.01546) · [Code](https://github.com/Vshayan/Antithetic-Flow-Matching) |
+| **[ShiftBench: A Robustness Benchmark for Industrial Visual Anomaly Detection under Distribution Shift](https://arxiv.org/abs/2612.00491)** | `工业异常检测` `鲁棒性基准` ShiftBench 构建工业异常检测分布偏移鲁棒性基准，涵盖多种偏移与工业类别，可用于评估检测与定位可靠性。 | [PDF](https://arxiv.org/pdf/2612.00491) |
+| **[ReTTT-AD: Test-Time Training Neighborhood Prediction for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2611.41558)** | `零样本` `异常定位` 提出基于测试时训练的邻域预测零样本异常检测方法，在14个基准的工业与医学异常定位实验上验证，适合阅读其局部上下文建模思路。 | [PDF](https://arxiv.org/pdf/2611.41558) |
+| **[DecisionAD: Training-Free Anomaly Detection with Consistent Answers and Visual Evidence](https://arxiv.org/abs/2611.41111)** | `零样本异常检测` `视觉语言模型` 无需训练的视觉语言决策式异常检测器，可在工业图像上给出带证据图的异常判定，并在五个工业数据集上取得较高图像级AUROC，适合关注零样本工业检测落地。 | [PDF](https://arxiv.org/pdf/2611.41111) |
+| **[Capacity-equilibrium reconstruction for multi-class anomaly detection in image-based inspection](https://arxiv.org/abs/2611.39483)** | `多类异常检测` `重建` 提出容量均衡重建CER方法，通过注意力与分层补偿提升多类工业图像异常检测的精度与敏感度。 | [PDF](https://arxiv.org/pdf/2611.39483) |
+| **[Unlocking Dense Vision Foundation Models for Training-Free Few-Shot Anomaly Detection via Position-Debiased Piecewise-Linear Manifolds](https://arxiv.org/abs/2611.35541)** | `少样本异常检测` `免训练` 提出免训练少样本工业异常检测框架 DPLM-AD，通过位置去偏分段线性流形建模分离外观与空间细化，并在 MVTec-AD、VisA 等工业基准验证效果。 | [PDF](https://arxiv.org/pdf/2611.35541) |
+| **[ADClaw: A Programmable Visual Agent for Industrial Anomaly Detection and Understanding](https://arxiv.org/abs/2611.34591)** | `工业异常检测` `视觉智能体` ADClaw用可执行代码智能体反复检验异常假设，免微调即可在2D/3D工业检测基准上定位缺陷，并兼具异常理解能力，值得阅读。 | [PDF](https://arxiv.org/pdf/2611.34591) |
+| **[Beyond Isolated Patch Matching: Dual-Scale Common-Mode Suppression for Training-Free Few-Shot Anomaly Detection](https://arxiv.org/abs/2611.38044)** | `少样本` `免训练` 该文提出双尺度共模抑制的免训练少样本异常检测，在MVTec-AD与VisA上验证，可关注其抑制干扰、提升缺陷可分性的思路。 | [PDF](https://arxiv.org/pdf/2611.38044) |
+| **[One Subspace Is Not Enough: LocalSubspaceAD for Training-Free Few-Shot Anomaly Detection](https://arxiv.org/abs/2611.32424)** | `少样本检测` `子空间建模` 将基础模型patch特征聚类为多个局部子空间，免训练实现少样本工业异常检测，并在MVTec AD、VisA、Real-IAD上验证图像与像素级异常评分。 | [PDF](https://arxiv.org/pdf/2611.32424) |
+| **[Inspect Before You Decide: Evidence-Guided Visual Search for Industrial Anomaly Detection](https://arxiv.org/abs/2611.29551)** | `多模态大模型` `工业异常检测` EVAD用MCTS引导MLLM逐步搜索细粒度视觉证据，在多个工业异常检测任务上验证有效，值得关注其证据推理思路。 | [PDF](https://arxiv.org/pdf/2611.29551) |
+| **[SCRA-CLIP: Spherical-Contextual Representation Adaptation for Zero-Shot Anomaly Detection](https://arxiv.org/abs/2611.29545)** | `零样本检测` `视觉语言模型` SCRA-CLIP用球面原型提示与上下文偏差适配CLIP做零样本异常检测定位，并在工业与医学基准验证，适合工业视觉跨域检测参考。 | [PDF](https://arxiv.org/pdf/2611.29545) |
+| **[Analyzing Multi-Layer Visual Representations of Large Vision-Language Models for Anomaly Detection](https://arxiv.org/abs/2611.27128)** | `LVLM特征分析` `MVTec AD` 分析 LVLM 多层视觉表示对异常检测的影响，并在 MVTec AD/LOCO 上评估工业图像缺陷，为层选择提供经验参考。 | [PDF](https://arxiv.org/pdf/2611.27128) |
+| **[EviRef: Evidence-Specific Memories for Logical Anomaly Detection across Capture Conditions](https://arxiv.org/abs/2611.19172)** | `逻辑异常检测` `工业检测` EviRef为逻辑异常检测按证据族建立独立参考记忆，无需训练，在VID-AD与MVTec LOCO AD工业场景验证，可读其多证据约束思路。 | [PDF](https://arxiv.org/pdf/2611.19172) |
 | **[CASCADE: Constraint-Aware SCAffolded DEcomposition for Logical Anomaly Detection](https://arxiv.org/abs/2611.13820)** | `逻辑异常检测` `视觉语言模型` 提出免训练约束感知视觉支架分解框架，用LVLM在MVTec-LOCO与VID-AD上验证逻辑异常检测，提升少样本性能。 | [PDF](https://arxiv.org/pdf/2611.13820) |
 | **[TIRAD: Text-guided Image Residual Learning for Generalist Anomaly Detection](https://arxiv.org/abs/2611.12023)** | `多模态` `残差学习` TIRAD用文本残差门控图像残差做通用异常检测，并在工业基准上验证，可作为多模态工业异常检测的参考。 | [PDF](https://arxiv.org/pdf/2611.12023) |
 | **[TripletAD: Weakly Supervised Anomaly Detection in Embedding Space with Rare Anomalies and Scarce Labels](https://arxiv.org/abs/2611.10352)** | `弱监督` `嵌入空间` TripletAD用三元组间隔嵌入与软惩罚实现弱监督异常检测，在MVTec-AD稀疏标签下优于基线，可参考其稀缺标签利用思路。 | [PDF](https://arxiv.org/pdf/2611.10352) |
