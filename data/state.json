@@ -1,16 +1,16 @@
 {
-  "last_collected_until": "2026-12-07T10:02:21.002305+00:00",
-  "last_run_at": "2026-12-07T10:16:02+00:00",
-  "collected": 550,
-  "llm_calls": 66,
-  "pending": 14,
+  "last_collected_until": "2026-12-14T15:55:43.092943+00:00",
+  "last_run_at": "2026-12-14T16:20:48+00:00",
+  "collected": 537,
+  "llm_calls": 46,
+  "pending": 13,
   "review_errors": 0,
   "mode": "agent",
   "missing_abstract": 5,
   "sources": {
     "arXiv": {
       "status": "ok",
-      "candidates": 29
+      "candidates": 16
     },
     "ACMMM 2026": {
       "status": "failed",
@@ -20,22 +20,22 @@
       "status": "ok",
       "scanned": 4041,
       "candidates": 65,
-      "details_checked": 40,
+      "details_checked": 25,
       "details_failed": 0,
-      "details_deferred": 25,
+      "details_deferred": 0,
       "phase": "active",
       "catalog_changed": false,
       "search_skipped_unchanged": true
     },
     "ICCV 2026": {
       "status": "skipped",
-      "reason": "not_scheduled"
+      "reason": "not_scheduled，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ECCV 2026": {
       "status": "ok",
       "scanned": 2834,
       "candidates": 40,
-      "details_checked": 40,
+      "details_checked": 0,
       "details_failed": 0,
       "details_deferred": 0,
       "phase": "active",
@@ -44,13 +44,13 @@
     },
     "NeurIPS 2026": {
       "status": "ok",
-      "scanned": 9123,
+      "scanned": 9122,
       "candidates": 76,
-      "details_checked": 40,
+      "details_checked": 36,
       "details_failed": 0,
-      "details_deferred": 36,
-      "deepseek_hits": 10,
-      "catalog_only": 66,
+      "details_deferred": 0,
+      "deepseek_hits": 15,
+      "catalog_only": 61,
       "deepseek_only": 0,
       "deepseek_new": [],
       "phase": "active",
@@ -61,7 +61,7 @@
       "status": "ok",
       "scanned": 5348,
       "candidates": 36,
-      "details_checked": 36,
+      "details_checked": 0,
       "details_failed": 0,
       "details_deferred": 0,
       "phase": "active",
@@ -72,9 +72,9 @@
       "status": "ok",
       "scanned": 6552,
       "candidates": 54,
-      "details_checked": 40,
+      "details_checked": 14,
       "details_failed": 0,
-      "details_deferred": 14,
+      "details_deferred": 0,
       "phase": "active",
       "catalog_changed": false,
       "search_skipped_unchanged": true
@@ -85,7 +85,7 @@
       "candidates": 191,
       "details_checked": 40,
       "details_failed": 0,
-      "details_deferred": 151,
+      "details_deferred": 111,
       "phase": "active",
       "catalog_changed": false,
       "search_skipped_unchanged": true
@@ -94,26 +94,22 @@
       "status": "ok",
       "scanned": 974,
       "candidates": 15,
-      "details_checked": 15,
+      "details_checked": 0,
       "details_failed": 0,
       "details_deferred": 0,
-      "deepseek_hits": 1,
-      "catalog_only": 14,
-      "deepseek_only": 0,
-      "deepseek_new": [],
       "phase": "active",
-      "catalog_changed": true,
-      "search_skipped_unchanged": false
+      "catalog_changed": false,
+      "search_skipped_unchanged": true
     },
     "TPAMI 2026": {
-      "status": "ok",
-      "scanned": 2151,
-      "candidates": 16,
-      "details_checked": 16,
-      "details_failed": 0,
+      "status": "partial",
+      "scanned": 2086,
+      "candidates": 15,
+      "details_checked": 0,
+      "details_failed": 1,
       "details_deferred": 0,
-      "deepseek_hits": 2,
-      "catalog_only": 14,
+      "deepseek_hits": 0,
+      "catalog_only": 15,
       "deepseek_only": 0,
       "deepseek_new": [],
       "phase": "active",
@@ -121,26 +117,22 @@
       "search_skipped_unchanged": false
     },
     "IJCV 2026": {
-      "status": "ok",
-      "scanned": 802,
+      "status": "partial",
+      "scanned": 807,
       "candidates": 7,
-      "details_checked": 7,
-      "details_failed": 0,
+      "details_checked": 0,
+      "details_failed": 2,
       "details_deferred": 0,
-      "deepseek_hits": 0,
-      "catalog_only": 6,
-      "deepseek_only": 0,
-      "deepseek_new": [],
       "phase": "active",
-      "catalog_changed": true,
-      "search_skipped_unchanged": false
+      "catalog_changed": false,
+      "search_skipped_unchanged": true
     },
     "TIP 2026": {
-      "status": "partial",
-      "scanned": 1498,
+      "status": "ok",
+      "scanned": 1497,
       "candidates": 21,
-      "details_checked": 19,
-      "details_failed": 2,
+      "details_checked": 3,
+      "details_failed": 0,
       "details_deferred": 0,
       "deepseek_hits": 0,
       "catalog_only": 21,
@@ -156,49 +148,49 @@
     },
     "CVPR 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ICCV 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ECCV 2027": {
       "status": "skipped",
-      "reason": "not_scheduled"
+      "reason": "not_scheduled，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "NeurIPS 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ICLR 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ICML 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "AAAI 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "IJCAI 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "TPAMI 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "IJCV 2027": {
-      "status": "ok",
-      "scanned": 518,
-      "candidates": 0,
+      "status": "partial",
+      "scanned": 523,
+      "candidates": 1,
       "details_checked": 0,
-      "details_failed": 0,
+      "details_failed": 1,
       "details_deferred": 0,
       "deepseek_hits": 0,
-      "catalog_only": 0,
+      "catalog_only": 1,
       "deepseek_only": 0,
       "deepseek_new": [],
       "phase": "active",
@@ -207,19 +199,24 @@
     },
     "TIP 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     }
   },
-  "deepseek_search_calls": 12,
+  "deepseek_search_calls": 8,
   "deepseek_search_errors": {},
   "code_backfill": {
-    "checked": 27,
-    "added": 0,
+    "checked": 100,
+    "added": 9,
     "removed": 5,
-    "search_calls": 75,
-    "model_calls": 10,
-    "errors": [],
-    "error": ""
+    "search_calls": 174,
+    "model_calls": 103,
+    "errors": [
+      {
+        "paper_id": "neurips:/virtual/2026/poster/148609",
+        "reason": "HTTP 500"
+      }
+    ],
+    "error": "HTTP 500"
   },
   "llm_status": "enabled",
   "review_blocked": false,
@@ -229,12 +226,12 @@
     "rejected": 3
   },
   "missing_scope_evidence": 6,
-  "investigations": 19,
-  "investigation_search_calls": 57,
+  "investigations": 15,
+  "investigation_search_calls": 45,
   "last_collection_sources": {
     "arXiv": {
       "status": "ok",
-      "candidates": 29
+      "candidates": 16
     },
     "ACMMM 2026": {
       "status": "failed",
@@ -244,22 +241,22 @@
       "status": "ok",
       "scanned": 4041,
       "candidates": 65,
-      "details_checked": 40,
+      "details_checked": 25,
       "details_failed": 0,
-      "details_deferred": 25,
+      "details_deferred": 0,
       "phase": "active",
       "catalog_changed": false,
       "search_skipped_unchanged": true
     },
     "ICCV 2026": {
       "status": "skipped",
-      "reason": "not_scheduled"
+      "reason": "not_scheduled，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ECCV 2026": {
       "status": "ok",
       "scanned": 2834,
       "candidates": 40,
-      "details_checked": 40,
+      "details_checked": 0,
       "details_failed": 0,
       "details_deferred": 0,
       "phase": "active",
@@ -268,13 +265,13 @@
     },
     "NeurIPS 2026": {
       "status": "ok",
-      "scanned": 9123,
+      "scanned": 9122,
       "candidates": 76,
-      "details_checked": 40,
+      "details_checked": 36,
       "details_failed": 0,
-      "details_deferred": 36,
-      "deepseek_hits": 10,
-      "catalog_only": 66,
+      "details_deferred": 0,
+      "deepseek_hits": 15,
+      "catalog_only": 61,
       "deepseek_only": 0,
       "deepseek_new": [],
       "phase": "active",
@@ -285,7 +282,7 @@
       "status": "ok",
       "scanned": 5348,
       "candidates": 36,
-      "details_checked": 36,
+      "details_checked": 0,
       "details_failed": 0,
       "details_deferred": 0,
       "phase": "active",
@@ -296,9 +293,9 @@
       "status": "ok",
       "scanned": 6552,
       "candidates": 54,
-      "details_checked": 40,
+      "details_checked": 14,
       "details_failed": 0,
-      "details_deferred": 14,
+      "details_deferred": 0,
       "phase": "active",
       "catalog_changed": false,
       "search_skipped_unchanged": true
@@ -309,7 +306,7 @@
       "candidates": 191,
       "details_checked": 40,
       "details_failed": 0,
-      "details_deferred": 151,
+      "details_deferred": 111,
       "phase": "active",
       "catalog_changed": false,
       "search_skipped_unchanged": true
@@ -318,26 +315,22 @@
       "status": "ok",
       "scanned": 974,
       "candidates": 15,
-      "details_checked": 15,
+      "details_checked": 0,
       "details_failed": 0,
       "details_deferred": 0,
-      "deepseek_hits": 1,
-      "catalog_only": 14,
-      "deepseek_only": 0,
-      "deepseek_new": [],
       "phase": "active",
-      "catalog_changed": true,
-      "search_skipped_unchanged": false
+      "catalog_changed": false,
+      "search_skipped_unchanged": true
     },
     "TPAMI 2026": {
-      "status": "ok",
-      "scanned": 2151,
-      "candidates": 16,
-      "details_checked": 16,
-      "details_failed": 0,
+      "status": "partial",
+      "scanned": 2086,
+      "candidates": 15,
+      "details_checked": 0,
+      "details_failed": 1,
       "details_deferred": 0,
-      "deepseek_hits": 2,
-      "catalog_only": 14,
+      "deepseek_hits": 0,
+      "catalog_only": 15,
       "deepseek_only": 0,
       "deepseek_new": [],
       "phase": "active",
@@ -345,26 +338,22 @@
       "search_skipped_unchanged": false
     },
     "IJCV 2026": {
-      "status": "ok",
-      "scanned": 802,
+      "status": "partial",
+      "scanned": 807,
       "candidates": 7,
-      "details_checked": 7,
-      "details_failed": 0,
+      "details_checked": 0,
+      "details_failed": 2,
       "details_deferred": 0,
-      "deepseek_hits": 0,
-      "catalog_only": 6,
-      "deepseek_only": 0,
-      "deepseek_new": [],
       "phase": "active",
-      "catalog_changed": true,
-      "search_skipped_unchanged": false
+      "catalog_changed": false,
+      "search_skipped_unchanged": true
     },
     "TIP 2026": {
-      "status": "partial",
-      "scanned": 1498,
+      "status": "ok",
+      "scanned": 1497,
       "candidates": 21,
-      "details_checked": 19,
-      "details_failed": 2,
+      "details_checked": 3,
+      "details_failed": 0,
       "details_deferred": 0,
       "deepseek_hits": 0,
       "catalog_only": 21,
@@ -380,49 +369,49 @@
     },
     "CVPR 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ICCV 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ECCV 2027": {
       "status": "skipped",
-      "reason": "not_scheduled"
+      "reason": "not_scheduled，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "NeurIPS 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ICLR 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "ICML 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "AAAI 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "IJCAI 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "TPAMI 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     },
     "IJCV 2027": {
-      "status": "ok",
-      "scanned": 518,
-      "candidates": 0,
+      "status": "partial",
+      "scanned": 523,
+      "candidates": 1,
       "details_checked": 0,
-      "details_failed": 0,
+      "details_failed": 1,
       "details_deferred": 0,
       "deepseek_hits": 0,
-      "catalog_only": 0,
+      "catalog_only": 1,
       "deepseek_only": 0,
       "deepseek_new": [],
       "phase": "active",
@@ -431,7 +420,7 @@
     },
     "TIP 2027": {
       "status": "skipped",
-      "reason": "awaiting_catalog"
+      "reason": "awaiting_catalog，下次检查 2026-12-21T10:02:21.086156+00:00"
     }
   },
   "review_only": false,
@@ -441,9 +430,9 @@
       "phase": "active",
       "fingerprint": "5b038c0d979b46b0684a7f5a8f42e6bfa7d65658c7fca06a67c4e7613fd3093a",
       "stable_since": "2026-11-07T23:41:43.694406+00:00",
-      "unchanged_checks": 2,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "unchanged_checks": 3,
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "https://openaccess.thecvf.com/CVPR2026?day=all",
       "search_failed": false,
       "last_search_at": "2026-11-07T23:41:43.694406+00:00"
@@ -457,31 +446,31 @@
       "phase": "active",
       "fingerprint": "4709f543d2da3d141b0df251242bf4f34bc1dbc638d295cfe3a290fb3cbb6f6f",
       "stable_since": "2026-11-07T23:41:43.694406+00:00",
-      "unchanged_checks": 2,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "unchanged_checks": 3,
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "https://eccv.ecva.net/Conferences/2026/AcceptedPapers",
       "search_failed": false,
       "last_search_at": "2026-11-07T23:41:43.694406+00:00"
     },
     "NeurIPS 2026": {
       "phase": "active",
-      "fingerprint": "8024bfdae2504baaa07f89424056455b3833225772ae5d08c9e90a526052c13e",
-      "stable_since": "2026-12-07T10:02:21.086156+00:00",
+      "fingerprint": "fe53a2d3f3b4b95227097b20f6265244eff89691f4a97768534d1b901d09e422",
+      "stable_since": "2026-12-14T15:55:43.195433+00:00",
       "unchanged_checks": 0,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "https://neurips.cc/Conferences/2026/AcceptedPapersInitial",
       "search_failed": false,
-      "last_search_at": "2026-12-07T10:02:21.086156+00:00"
+      "last_search_at": "2026-12-14T15:55:43.195433+00:00"
     },
     "ICLR 2026": {
       "phase": "active",
       "fingerprint": "e4d448cdee9f4de62ff33fecd4dce47ff63719d071092ea30caf93532dfe5cc1",
       "stable_since": "2026-11-07T23:41:43.694406+00:00",
-      "unchanged_checks": 2,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "unchanged_checks": 3,
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "https://proceedings.iclr.cc/paper_files/paper/2026",
       "search_failed": false,
       "last_search_at": "2026-11-07T23:41:43.694406+00:00"
@@ -490,9 +479,9 @@
       "phase": "active",
       "fingerprint": "cd1136c107e78daf11aedacd379192fb2287b06871c6499a82aefa4957b9a0e7",
       "stable_since": "2026-11-07T23:41:43.694406+00:00",
-      "unchanged_checks": 2,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "unchanged_checks": 3,
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "https://proceedings.mlr.press/v306/",
       "search_failed": false,
       "last_search_at": "2026-11-07T23:41:43.694406+00:00"
@@ -501,9 +490,9 @@
       "phase": "active",
       "fingerprint": "dfdc36fc7be899c35e090849597df7769b34ac32973d489a119989fa533ccc06",
       "stable_since": "2026-11-07T23:41:43.694406+00:00",
-      "unchanged_checks": 2,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "unchanged_checks": 3,
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "Crossref",
       "search_failed": false,
       "last_search_at": "2026-11-07T23:41:43.694406+00:00"
@@ -512,45 +501,45 @@
       "phase": "active",
       "fingerprint": "4f36ac33acea3446d6be812d6a8ae8c2764f51210f18bc680c1ae5fa25be3847",
       "stable_since": "2026-12-07T10:02:21.086156+00:00",
-      "unchanged_checks": 0,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "unchanged_checks": 1,
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "https://ijcai.org/proceedings/2026/",
       "search_failed": false,
       "last_search_at": "2026-12-07T10:02:21.086156+00:00"
     },
     "TPAMI 2026": {
       "phase": "active",
-      "fingerprint": "cb4c530ce6077b0e33ba964ee9afaa09092910b814771c3352921e87896959a0",
-      "stable_since": "2026-12-07T10:02:21.086156+00:00",
+      "fingerprint": "84b3e4bb56fcd93f4026da4cb164a76b36936671abfae2816979bb92d4357ab0",
+      "stable_since": "2026-12-14T15:55:43.195433+00:00",
       "unchanged_checks": 0,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "Crossref",
       "search_failed": false,
-      "last_search_at": "2026-12-07T10:02:21.086156+00:00"
+      "last_search_at": "2026-12-14T15:55:43.195433+00:00"
     },
     "IJCV 2026": {
       "phase": "active",
       "fingerprint": "37040fb3dcf6ed45ed4f21baae6850f413a608f905628f6663c03fe9d8ad99a8",
       "stable_since": "2026-12-07T10:02:21.086156+00:00",
-      "unchanged_checks": 0,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "unchanged_checks": 1,
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "Crossref",
       "search_failed": false,
       "last_search_at": "2026-12-07T10:02:21.086156+00:00"
     },
     "TIP 2026": {
       "phase": "active",
-      "fingerprint": "b4152f2cebe932d82851632b9e1e1854c82d7235d62b44afa735d1a3ff0b86ff",
-      "stable_since": "2026-12-07T10:02:21.086156+00:00",
+      "fingerprint": "01eabfd492fd30fdd368a0f166a36ec54a45e4cf6a7767674fa48f36518eb522",
+      "stable_since": "2026-12-14T15:55:43.195433+00:00",
       "unchanged_checks": 0,
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
       "catalog": "Crossref",
       "search_failed": false,
-      "last_search_at": "2026-12-07T10:02:21.086156+00:00"
+      "last_search_at": "2026-12-14T15:55:43.195433+00:00"
     },
     "CVPR 2027": {
       "phase": "awaiting_catalog",
@@ -600,14 +589,14 @@
     },
     "IJCV 2027": {
       "phase": "active",
-      "last_checked_at": "2026-12-07T10:02:21.086156+00:00",
-      "next_check_at": "2026-12-14T10:02:21.086156+00:00",
-      "fingerprint": "82a0ff118d84e0c6ce0cf7485aca40ac71ba9eae6868fd3e729e8bb7216ec374",
-      "stable_since": "2026-12-07T10:02:21.086156+00:00",
+      "last_checked_at": "2026-12-14T15:55:43.195433+00:00",
+      "next_check_at": "2026-12-21T15:55:43.195433+00:00",
+      "fingerprint": "3aef062d34e11a21b4d4627e0b34e8a94c374087415833937bfb5a77a87e607d",
+      "stable_since": "2026-12-14T15:55:43.195433+00:00",
       "unchanged_checks": 0,
       "catalog": "Crossref",
       "search_failed": false,
-      "last_search_at": "2026-12-07T10:02:21.086156+00:00"
+      "last_search_at": "2026-12-14T15:55:43.195433+00:00"
     },
     "TIP 2027": {
       "phase": "awaiting_catalog",
